@@ -16,10 +16,10 @@ output in /home/rstudio/projects/Xiaofeng_Li/in_class_exercises/id_mapping/docs/
 ## 3. Identifiers clean
 Example: removing version suffixes from Ensembl identifiers before mapping.
 
-# Ensembl transcript IDs with version suffixes
+### Ensembl transcript IDs with version suffixes
 ids <- c("ENST00000335137.4", "ENST00000448914.1")
 
-# Strip version suffix
+### Strip version suffix
 ids_clean <- sub("\\..*$", "", ids)
 
 ids_clean
@@ -35,16 +35,16 @@ Example: mapping Ensembl gene IDs to HGNC symbols using biomaRt.
 ```{r}
 library(biomaRt)
 
-# Connect to Ensembl
+### Connect to Ensembl
 mart <- useMart(
   biomart = "ensembl",
   dataset = "hsapiens_gene_ensembl"
 )
 
-# Input Ensembl gene IDs
+### Input Ensembl gene IDs
 ensembl_ids <- c("ENSG00000139618", "ENSG00000157764")
 
-# Query mapping
+### Query mapping
 mapping <- getBM(
   filters = "ensembl_gene_id",
   attributes = c("ensembl_gene_id", "hgnc_symbol"),
@@ -58,15 +58,15 @@ Example: caching the mapping for reproducibility.
 ```{r}
 saveRDS(mapping, file = "ensembl_to_hgnc_mapping.rds")
 ```
-5. GEO example merging expression results with an annotation table.
+## 5. GEO example merging expression results with an annotation table.
 ```{r}
-# Differential expression results
+### Differential expression results
 expr <- data.frame(
   ensembl_gene_id = c("ENSG00000139618", "ENSG00000157764"),
   logFC = c(1.2, -0.8)
 )
 
-# Merge with annotation
+### Merge with annotation
 expr_annotated <- merge(
   expr,
   mapping,
@@ -78,6 +78,6 @@ expr_annotated
 
 Example: checking mapping coverage.
 
-# Proportion of genes successfully mapped
+### Proportion of genes successfully mapped
 mean(expr_annotated$hgnc_symbol != "")
 ```
