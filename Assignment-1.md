@@ -90,5 +90,5 @@ SQL filtered out 65 datasets that met my requirements. I then searched for "bulk
 
 ## GSE104674
 - The diurnal rhythm of adipose tissue gene expression is reduced in obese patients with type 2 diabetes
-This dataset investigates the diurnal rhythm variations of gene expression in human subcutaneous adipose tissue, directly linked to metabolic regulation and the physiological mechanisms of type 2 diabetes. It utilizes bulk RNA-seq data from human adipose tissue, ensuring high biological relevance. 
-The dataset clearly categorizes the control and experimental groups: the control group consists of healthy individuals, while the experimental group comprises obese diabetic patients. The dataset contains 48 samples from 12 patients, including 6 obese diabetic patients and 6 age-matched lean healthy individuals.
+This dataset investigates the diurnal rhythm variations of gene expression in human subcutaneous adipose tissue, directly linked to metabolic regulation and the physiological mechanisms of type 2 diabetes. It utilizes bulk RNA-seq data from human adipose tissue, ensuring high biological relevance.  
+- The dataset clearly categorizes the control and experimental groups: the control group consists of healthy individuals, while the experimental group comprises obese diabetic patients. The dataset contains 48 samples from 12 patients, including 6 obese diabetic patients and 6 age-matched lean healthy individuals.
