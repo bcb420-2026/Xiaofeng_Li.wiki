@@ -92,3 +92,9 @@ SQL filtered out 65 datasets that met my requirements. I then searched for "bulk
 - The diurnal rhythm of adipose tissue gene expression is reduced in obese patients with type 2 diabetes
 This dataset investigates the diurnal rhythm variations of gene expression in human subcutaneous adipose tissue, directly linked to metabolic regulation and the physiological mechanisms of type 2 diabetes. It utilizes bulk RNA-seq data from human adipose tissue, ensuring high biological relevance.  
 - The dataset clearly categorizes the control and experimental groups: the control group consists of healthy individuals, while the experimental group comprises obese diabetic patients. The dataset contains 48 samples from 12 patients, including 6 obese diabetic patients and 6 age-matched lean healthy individuals.
+
+# Problems Note
+- Volcano plot detect many Na value in the DESeq2 results. It because some gene express complete separation(control=0 or diabetes=0), so FC going to inf or -inf. That's normal in calculation and may because the real biological effects so cannot remove them. But for safety I used following code to filter low expression gene to make sure the complete separation is not caused by read depth is too low.  
+```{r}
+keep <- rowSums(counts_final >= 10) >= 3
+```
