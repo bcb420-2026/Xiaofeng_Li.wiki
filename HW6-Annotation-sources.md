@@ -42,7 +42,7 @@ Official website:
 https://hpo.jax.org
 
 Download page:
-https://hpo.jax.org/app/download/annotation
+https://hpo.jax.org/data/annotations
 
 OBO file (ontology structure):
 http://purl.obolibrary.org/obo/hp.obo
