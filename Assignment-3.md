@@ -4,3 +4,20 @@ I started by reviewing all the analysis results and thinking about how to transf
 I first structured the presentation into a standard flow: background, research question, data and preprocessing, differential expression results, enrichment analysis, and conclusion. For the background, I focused on explaining why adipose tissue is important in metabolism and insulin sensitivity, and why understanding its molecular changes in type 2 diabetes is meaningful. I kept this section concise, only including the key biological context necessary to understand the rest of the talk. I reviewed the [original paper](https://pubmed.ncbi.nlm.nih.gov/30737520/) and learned more about its key findings: gene downregulation was stronger in the diabetes group than upregulation.
 
 When working on the research question slide, I refined the wording several times to make it specific and easy to follow. I framed it around identifying which genes and pathways are altered in diabetic adipose tissue and how these changes may relate to obesity and metabolic dysfunction. This helped create a clear transition from background to analysis.
+
+# Method
+For the methods-related slides, I avoided too much technical detail and instead highlighted the key steps: data source, preprocessing, normalization, and the statistical framework used for differential expression. I made sure that all parameters and thresholds were clearly stated, since these are important for reproducibility, but I kept the explanations brief so that the audience would not get lost in methodology.
+
+# Result
+The results section required the most time. I carefully selected which figures to include and how to present them. For the differential expression results, I chose a heatmap to show overall expression patterns, since it clearly demonstrates the separation between diabetic and control samples. I wrote short, direct descriptions to guide the audience on what to look for, such as the presence of distinct clusters and the balance between upregulated and downregulated genes.
+
+For the enrichment analysis, I separated ORA and GSEA into two parts to avoid confusion. I summarized the ORA results as key biological themes rather than listing too many terms, focusing on extracellular components and metabolic processes. For GSEA, I emphasized that it considers the full gene list and highlights coordinated pathway-level changes. The Cytoscape network visualization was included to provide an intuitive overview, and I explicitly pointed out that downregulated pathways dominate the network.
+
+# Interpretation
+While writing the explanation for these results, I made an effort to connect each finding back to biology. Instead of just describing pathways, I translated them into biological implications, such as reduced mitochondrial activity, impaired lipid oxidation, and tissue remodeling. This helped unify the results into a coherent story rather than a collection of independent observations.
+
+In the final section, I focused on synthesizing the results into a few clear take-home messages. I avoided introducing any new information and instead reinforced the main conclusions: that type 2 diabetes leads to systematic transcriptomic alterations in adipose tissue, particularly affecting metabolism and extracellular structure, and that these changes are consistent with known mechanisms of obesity and insulin resistance.
+
+Throughout the process, I repeatedly revised the slides to improve clarity and flow. I reduced text wherever possible, ensured that each slide conveyed one main idea, and aligned the figures with the spoken explanation. I also checked that the transitions between slides were smooth, so that the presentation would feel continuous rather than fragmented.
+
+By the end, the presentation formed a coherent narrative from background to conclusion, with each part logically supporting the next. The final version clearly communicates both the analytical results and their biological significance, making it suitable for an academic presentation setting.
